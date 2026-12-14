@@ -1,0 +1,133 @@
+<html>
+<head>
+    <title>Movies</title>
+    <style>
+        body{
+            background: #17243b;
+            font-family: Arial;
+            color: white;
+        }
+        .grid{
+            display: grid;
+            grid-template-columns: 200px 1fr 1fr 1fr;
+            grid-template-rows: 65px 180px 320px 50px;
+            gap: 8px;
+            margin: 30px;
+        }
+        .brand{
+            grid-area: 1/1/2/2;
+            background: #ffda32;
+            color: black;
+            text-align: center;
+        }
+        .links{
+            grid-area: 1/2/2/5;
+            background: #263b59;
+            padding: 22px;
+        }
+        .info{
+            grid-area: 2/1/4/2;
+            background: #263b59;
+            padding: 15px;
+        }
+        .banner{
+            grid-area: 2/2/3/5;
+            background: #ffda32;
+            color: black;
+            padding: 20px;
+        }
+        .first{
+            grid-area: 3/2/4/3;
+        }
+        .second{
+            grid-area: 3/3/4/4;
+        }
+        .third{
+            grid-area: 3/4/4/5;
+        }
+        .first,.second,.third{
+            background: #263b59;
+            border-top: 5px solid #ffda32;
+            padding: 15px;
+        }
+        .end{
+            grid-area: 4/1/5/5;
+            background: #ffda32;
+            color: black;
+            text-align: center;
+        }
+        img{
+            width: 100%;
+            height: 175px;
+            object-fit: cover;
+        }
+        a{
+            color: #ffda32;
+            margin-right: 30px;
+            text-decoration: none;
+        }
+        h1{
+            font-size: 45px;
+            margin: 12px 0;
+        }
+        h2{
+            font-size: 21px;
+        }
+        p{
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="grid">
+    <div class="brand">
+        <h2>DM</h2>
+    </div>
+
+    <div class="links">
+        <a href="index.html">Home</a>
+        <a href="yellow.html">Minions</a>
+        <a href="people.html">Characters</a>
+        <a href="history.html">Movies</a>
+    </div>
+
+    <div class="info">
+        <h2>Киноны цуврал</h2>
+        <hr>
+        <p>2010 - Despicable Me</p>
+        <p>2013 - Despicable Me 2</p>
+        <p>2017 - Despicable Me 3</p>
+        <p>2024 - Despicable Me 4</p>
+    </div>
+
+    <div class="banner">
+        <h1>THE MOVIE SERIES</h1>
+        <p>Грюгийн адал явдал үргэлжилсээр байна.</p>
+    </div>
+
+    <div class="first">
+        <img src="https://image.tmdb.org/t/p/w500/9lOloREsAhBu0pEtU0BgeR1rHyo.jpg">
+        <h2>Анхны кино</h2>
+        <p>2010 онд Despicable Me кино гарсан.</p>
+    </div>
+
+    <div class="second">
+        <img src="https://images8.alphacoders.com/507/thumb-1920-507604.png">
+        <h2>Minions</h2>
+        <p>2015 онд Минионуудын бие даасан кино гарсан.</p>
+    </div>
+
+    <div class="third">
+        <img src="https://www.slashfilm.com/img/gallery/every-illumination-movie-ranked-from-worst-to-best/l-intro-1656864105.jpg">
+        <h2>Illumination</h2>
+        <p>Despicable Me киног бүтээсэн хүүхэлдэйн киноны студи.</p>
+    </div>
+
+    <div class="end">
+        <p>2026 — Үжин — Despicable Me</p>
+    </div>
+</div>
+
+</body>
+</html>
